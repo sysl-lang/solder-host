@@ -25,7 +25,7 @@ import sysl.posix.tty.{raw, cooked, tty_writer}
 var vm = solder()
 var input = stdin()
 
-print("SOLDER. Type a line, or BYE to leave.")
+println("SOLDER. Type a line, or BYE to leave.")
 
 if raw()
     // `tty_writer` and not `stdout`, because what the editor echoes has to appear as it is typed
